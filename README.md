@@ -23,10 +23,10 @@ Most of my work happens in private company repos, which is why the contribution 
 
 ### 🧰 Stack
 
-**AI:** LLM APIs (Claude, Gemini, OpenAI), agents and tool use, RAG, CLIP, PyTorch, Hugging Face
-**Backend:** Python (FastAPI, Flask), TypeScript / Node, Supabase / Postgres
-**Frontend / mobile:** Next.js, React, Tailwind, Flutter
-**Other:** C++, Docker, Linux
+- **AI:** LLM APIs (Claude, Gemini, OpenAI), agents and tool use, RAG, CLIP, PyTorch, Hugging Face
+- **Backend:** Python (FastAPI, Flask), TypeScript / Node, Supabase / Postgres
+- **Frontend / mobile:** Next.js, React, Tailwind, Flutter
+- **Other:** C++, Docker, Linux
 
 ---
 ⭐ If something here is useful, a follow helps.
